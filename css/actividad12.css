@@ -1,0 +1,15 @@
+div{
+    width: 300px;
+    min-height: 100px;
+    padding: 15px;
+    margin: 20px;
+}
+.pop{
+    background-color: aqua;
+}
+.bob{
+    background-color: orange;
+}
+.tot{
+    background-color: green;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/actividad13 A.css">
+</head>
+<body>
+<main class="tarjeta">
+        <h1>Calculadora de notas</h1>
+        <p>Introduce las tres calificaciones (de 0 a 10).</p>
+
+        <label for="nota1">Nota 1</label>
+        <input type="number" id="nota1" min="0" max="10" step="any">
+
+        <label for="nota2">Nota 2</label>
+        <input type="number" id="nota2" min="0" max="10" step="any">
+
+        <label for="nota3">Nota 3</label>
+        <input type="number" id="nota3" min="0" max="10" step="any">
+
+        <button type="button" onclick="calculateMedia()">Calcular media</button>
+
+        <h2>Resultado</h2>
+        <p id="resultado">Todavía no has calculado ninguna media.</p>
+        <p id="clasificacion"></p>
+
+        <hr>
+        <p>Medias calculadas correctamente: <strong id="contador">0</strong></p>
+
+        <button type="button" class="secundario" onclick="changeDetail()">
+            Mostrar / ocultar explicación
+        </button>
+        <p id="detalle">Explicación oculta.</p>
+    </main>
+    <script src="../js/actividad13 A.js"></script>
+</div>
+</body>
+</html>

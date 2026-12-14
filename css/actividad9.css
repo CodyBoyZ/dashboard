@@ -1,0 +1,9 @@
+#destacado {
+    background-color: yellow;
+    font-family: Arial;
+    font-size: large;
+}
+.oferta {
+    font-weight: bold;
+    color: red;
+}

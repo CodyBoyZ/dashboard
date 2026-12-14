@@ -1,0 +1,24 @@
+ body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        button {
+            font-size: 30px;
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+
+        #corazon {
+            color: gray;
+        }
+
+        .activo {
+            color: red !important;
+        }
+
+        p {
+            font-size: 20px;
+        }

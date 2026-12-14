@@ -1,0 +1,21 @@
+body{
+    
+    background-image: url("/home/aulatic/Documentos/Gonçalo Gonçalves 1ºbach/img/John.webp");
+ background-color: #793737;
+}
+h1{
+    
+    color: blue;
+    text-align: center;
+}
+
+.pop {
+
+    color: gray;
+    font-size: 16px;
+    font-family: arial;
+}
+.bob {
+    color: green;
+    font-style: italic;
+}
